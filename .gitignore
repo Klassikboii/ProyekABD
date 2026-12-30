@@ -33,3 +33,6 @@ checkpoint/
 .idea/
 .DS_Store
 Thumbs.db
+
+saved_models/
+DatasetProyek/parquet_cache/
